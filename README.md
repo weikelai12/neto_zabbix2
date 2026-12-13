@@ -35,6 +35,7 @@
 На втором хосте обновлён конфиг агента (`/etc/zabbix/zabbix_agentd.conf`):
 ```ini
 Hostname=ivanovii-2
+```
 
 ## Задание 3. Привязка шаблона к хостам
 
